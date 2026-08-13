@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #1e1e2e;
+            color: #cdd6f4;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 12px;
+            background-color: #313244;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+        h1 { color: #89b4fa; margin-bottom: 0.5rem; }
+        
+        /* Stylt das Video mit abgerundeten Ecken */
+        video {
+            display: block;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hallo Welt!</h1>
+        <p>🙃</p>
+        <!-- Das Attribut 'loop' sorgt für die Endlosschleife -->
+        <video width="560" height="315" autoplay muted loop playsinline>
+            <source src="videoplayback.mp4" type="video/mp4">
+            Ihr Browser unterstützt das Video-Tag nicht.
+        </video>
+    </div>
+</body>
+</html>
